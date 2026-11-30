@@ -1,6 +1,6 @@
 # StormDesk for Home Assistant
 
-A custom integration for [StormDesk](https://github.com/d4vid87/stormdesk) — a self-hosted
+A custom integration for [StormDesk](https://mystormdesk.com/) — a self-hosted
 dashboard for your own weather station.
 
 Polls the dashboard's `/api/v1` over your LAN. No cloud, no account, no broker.
